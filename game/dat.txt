@@ -1,0 +1,7 @@
+127.0.0.1:7592#Yo'l
+1#RTX
+0#Fullscreen
+0.1#JON yo'qotilganda oshirilishi
+10#Uron
+0.1#ba'zi ma'lumotlarni serverga yuborish tezligi
+Behruzz#Isming
